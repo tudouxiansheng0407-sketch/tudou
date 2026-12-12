@@ -42,6 +42,7 @@ python3 run_design.py
 | 6 | 碰撞检查 | `outputs/reports/06_collision_check.md` |
 | 7 | 纵向剖面/层高 | `outputs/png/07_section_height_analysis.png` |
 | 8 | 装修方向效果 | `outputs/png/08_fitout_mood.png` |
+| 8b | 实拍感装修参考（单机位/五机位/篮球馆） | `outputs/png/references/` |
 | 9 | 询价清单 | `outputs/csv/09_fitout_cost_estimate.csv` |
 | 10 | DXF / SVG | `outputs/dxf/`、`outputs/svg/` |
 | — | 设计报告 | `outputs/reports/DESIGN_REPORT.md` |
