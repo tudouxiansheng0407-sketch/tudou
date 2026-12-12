@@ -1,0 +1,259 @@
+{
+  "name": "意向场地一层工作模型",
+  "disclaimer": "原DWG/柱距图未随本云任务送达。本模型全部柱位与柱截面为工作假设，对外投资测算前必须以原图或现场实测替换。",
+  "outline": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      42.0,
+      0.0
+    ],
+    [
+      42.0,
+      21.0
+    ],
+    [
+      0.0,
+      21.0
+    ]
+  ],
+  "building_area_m2": 844.0,
+  "usable_area_m2": 675.0,
+  "model_outline_area_m2": 882.0,
+  "grid_x": 8.4,
+  "grid_y": 8.4,
+  "column_size": 0.6,
+  "column_pad": 0.15,
+  "beam_clear_height_m": 5.3,
+  "slab_soffit_height_m": 5.5,
+  "clear_span_x_m": 7.800000000000001,
+  "clear_span_x_with_pad_m": 7.500000000000001,
+  "assumptions": [
+    {
+      "key": "柱距 X",
+      "value": "8.4 m（柱中心）",
+      "status": "待核实",
+      "source": "商业常见经济柱网 8.4m，原图未送达"
+    },
+    {
+      "key": "柱距 Y",
+      "value": "8.4 m（柱中心）",
+      "status": "待核实",
+      "source": "同上"
+    },
+    {
+      "key": "柱截面",
+      "value": "600×600 mm",
+      "status": "待核实",
+      "source": "保守假设；实测前不得按更小截面压缩净距"
+    },
+    {
+      "key": "柱周缓冲",
+      "value": "150 mm",
+      "status": "待核实",
+      "source": "防撞软包+通行安全余量"
+    },
+    {
+      "key": "工作轮廓",
+      "value": "42.0×21.0 m ≈ 882㎡",
+      "status": "待核实",
+      "source": "用于逼近任务所述约844㎡斜线区域；非竣工实测"
+    },
+    {
+      "key": "建筑面积",
+      "value": "844.0㎡",
+      "status": "任务给定",
+      "source": "斜线区域建筑面积"
+    },
+    {
+      "key": "实用面积",
+      "value": "675.0㎡",
+      "status": "任务给定",
+      "source": "物业实用口径"
+    },
+    {
+      "key": "梁底净高",
+      "value": "5.3 m",
+      "status": "任务给定",
+      "source": "投篮轨迹关键高度"
+    },
+    {
+      "key": "顶部高度",
+      "value": "5.5 m",
+      "status": "任务给定",
+      "source": "板底/结构顶部约值"
+    },
+    {
+      "key": "罚球距离",
+      "value": "5.65 m",
+      "status": "规范推算",
+      "source": "FIBA 罚球线距板面5.80−篮心偏距0.15"
+    },
+    {
+      "key": "三分距离",
+      "value": "6.75 m",
+      "status": "任务给定",
+      "source": "正面三分，篮心投影基准"
+    },
+    {
+      "key": "自动发球机外形",
+      "value": "深度1.20m × 宽2.20m（含收球位）",
+      "status": "待核实",
+      "source": "设备选型前占位；以厂家图纸替换"
+    },
+    {
+      "key": "收球网深度",
+      "value": "篮后 0.90 m",
+      "status": "待核实",
+      "source": "柔性隔网+收球通道占位"
+    }
+  ],
+  "columns": [
+    {
+      "id": "C01",
+      "cx": 0.0,
+      "cy": 0.0,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C02",
+      "cx": 8.4,
+      "cy": 0.0,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C03",
+      "cx": 16.8,
+      "cy": 0.0,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C04",
+      "cx": 25.200000000000003,
+      "cy": 0.0,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C05",
+      "cx": 33.6,
+      "cy": 0.0,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C06",
+      "cx": 42.0,
+      "cy": 0.0,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C07",
+      "cx": 0.0,
+      "cy": 8.4,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C08",
+      "cx": 8.4,
+      "cy": 8.4,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C09",
+      "cx": 16.8,
+      "cy": 8.4,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C10",
+      "cx": 25.200000000000003,
+      "cy": 8.4,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C11",
+      "cx": 33.6,
+      "cy": 8.4,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C12",
+      "cx": 42.0,
+      "cy": 8.4,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C13",
+      "cx": 0.0,
+      "cy": 16.8,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C14",
+      "cx": 8.4,
+      "cy": 16.8,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C15",
+      "cx": 16.8,
+      "cy": 16.8,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C16",
+      "cx": 25.200000000000003,
+      "cy": 16.8,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C17",
+      "cx": 33.6,
+      "cy": 16.8,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    },
+    {
+      "id": "C18",
+      "cx": 42.0,
+      "cy": 16.8,
+      "width": 0.6,
+      "depth": 0.6,
+      "assumed": true
+    }
+  ]
+}
