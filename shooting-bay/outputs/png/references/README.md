@@ -13,3 +13,5 @@
 | `ref_good_multibay.jpg` | 对标：多机位无人投篮训练馆 |
 
 装修方向：低成本工业简约 + 科技运动风；裸顶、防滑地、黑隔网、柱软包、防眩光照明。
+
+**墙面定案**：机位前面（端墙）不做复杂饰面，**喷色即可**；**底部加约 1.0–1.2m 防撞护垫**。详见 `fitout_wall_spray_pad.jpg` 与 `outputs/reports/08_wall_finish_spec.md`。
