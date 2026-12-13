@@ -1,0 +1,312 @@
+{
+  "disclaimer": "原DWG/柱距图未随本云任务送达。本模型全部柱位与柱截面为工作假设，对外投资测算前必须以原图或现场实测替换。",
+  "site": {
+    "building_area_m2": 844.0,
+    "usable_area_m2": 675.0,
+    "grid_x_assumed_m": 8.4,
+    "column_size_assumed_m": 0.6,
+    "clear_span_m": 7.800000000000001,
+    "clear_span_with_pad_m": 7.500000000000001,
+    "beam_clear_height_m": 5.3
+  },
+  "schemes": [
+    {
+      "id": "A",
+      "name": "A方案：3＋2组合",
+      "lease_area_m2": 203.36,
+      "rest_area_m2": 17.16,
+      "station_count": 5,
+      "collision_passed": true,
+      "fail_items": [],
+      "warn_count": 0,
+      "notes": [
+        "三连机位单跨净宽=7.50m，采用2.50m极限宽度，几乎无侧向施工余量。",
+        "若实测柱截面>600mm或柱距<8.4m，三连直接失败，须改B/D。",
+        "租赁约203㎡，控租优秀，但施工精度与体验略逊双连方案。"
+      ],
+      "description": "第一跨双连 + 第二跨三连极限贴跨，同向朝北。"
+    },
+    {
+      "id": "B",
+      "name": "B方案：2＋2＋1错位",
+      "lease_area_m2": 240.38,
+      "rest_area_m2": 24.42,
+      "station_count": 5,
+      "collision_passed": true,
+      "fail_items": [],
+      "warn_count": 0,
+      "notes": [
+        "各组最多双连，单跨内余量约0.95m，隔网与维护友好。",
+        "三跨错位布置，避免对射重叠；租赁约240㎡，落在200–250目标。",
+        "通道预留约1.5–2.5m柱间缝，满足初步1.5–1.8m通行，最终以消防为准。",
+        "在工作柱网假设成立时，为首店投资落地优先推荐。"
+      ],
+      "description": "三跨错位：双连+双连+单机，同向朝北，休息区压在机位北端空带。"
+    },
+    {
+      "id": "C",
+      "name": "C方案：五机位同向分段横列",
+      "lease_area_m2": 227.7,
+      "rest_area_m2": 15.3,
+      "station_count": 5,
+      "collision_passed": true,
+      "fail_items": [],
+      "warn_count": 2,
+      "notes": [
+        "同向排列动线清晰，视觉整齐。",
+        "机位被柱列自然分段，并非无柱通长五连。",
+        "与B同属分跨同向家族；B在分组灵活性与边角利用上略优。"
+      ],
+      "description": "沿柱网分跨布置五台同向机位，强调整齐与动线。"
+    },
+    {
+      "id": "D",
+      "name": "D方案：多朝向自由组合",
+      "lease_area_m2": 240.56,
+      "rest_area_m2": 23.4,
+      "station_count": 5,
+      "collision_passed": true,
+      "fail_items": [],
+      "warn_count": 2,
+      "notes": [
+        "两台东向利用 X 向跨柱，三台北向分跨，适应不规则柱网。",
+        "休息区嵌入东向机位北侧零碎空间。",
+        "隔网与灯控分区更复杂，装修成本高于纯同向方案。",
+        "租赁约241㎡；若原图柱网扭曲，本策略可作现场微调模板。"
+      ],
+      "description": "东向2台 + 北向3台分跨，休息区嵌入边角零碎空间。"
+    }
+  ],
+  "recommended": {
+    "id": "B",
+    "name": "B方案：2＋2＋1错位",
+    "lease_area_m2": 240.38,
+    "rest_area_m2": 24.42,
+    "station_count": 5,
+    "collision_passed": true,
+    "fail_items": [],
+    "warn_count": 0,
+    "notes": [
+      "各组最多双连，单跨内余量约0.95m，隔网与维护友好。",
+      "三跨错位布置，避免对射重叠；租赁约240㎡，落在200–250目标。",
+      "通道预留约1.5–2.5m柱间缝，满足初步1.5–1.8m通行，最终以消防为准。",
+      "在工作柱网假设成立时，为首店投资落地优先推荐。"
+    ],
+    "description": "三跨错位：双连+双连+单机，同向朝北，休息区压在机位北端空带。"
+  },
+  "trajectory": [
+    {
+      "case": "矮个罚球-低弧",
+      "release_height_m": 1.7,
+      "release_angle_deg": 48.0,
+      "distance_m": 5.65,
+      "v0_mps": 8.43,
+      "apex_height_m": 3.699,
+      "apex_x_m": 3.599,
+      "rim_entry_angle_deg": 32.3,
+      "ball_top_at_apex_m": 3.819,
+      "clearance_to_beam_m": 1.431,
+      "clearance_to_slab_m": 1.631,
+      "beam_conflict": false,
+      "slab_conflict": false,
+      "fixture_conflict_assumed_lights_at_m": 4.8,
+      "light_conflict": false,
+      "status": "PASS",
+      "note": "过梁余量 1431 mm；儿童/女性常见出手高"
+    },
+    {
+      "case": "成年罚球-标准",
+      "release_height_m": 2.0,
+      "release_angle_deg": 50.0,
+      "distance_m": 5.65,
+      "v0_mps": 8.16,
+      "apex_height_m": 3.994,
+      "apex_x_m": 3.347,
+      "rim_entry_angle_deg": 39.4,
+      "ball_top_at_apex_m": 4.114,
+      "clearance_to_beam_m": 1.136,
+      "clearance_to_slab_m": 1.336,
+      "beam_conflict": false,
+      "slab_conflict": false,
+      "fixture_conflict_assumed_lights_at_m": 4.8,
+      "light_conflict": false,
+      "status": "PASS",
+      "note": "过梁余量 1136 mm；常规罚球"
+    },
+    {
+      "case": "成年三分-低弧",
+      "release_height_m": 2.0,
+      "release_angle_deg": 45.0,
+      "distance_m": 6.75,
+      "v0_mps": 8.85,
+      "apex_height_m": 3.998,
+      "apex_x_m": 3.997,
+      "rim_entry_angle_deg": 34.6,
+      "ball_top_at_apex_m": 4.118,
+      "clearance_to_beam_m": 1.132,
+      "clearance_to_slab_m": 1.332,
+      "beam_conflict": false,
+      "slab_conflict": false,
+      "fixture_conflict_assumed_lights_at_m": 4.8,
+      "light_conflict": false,
+      "status": "PASS",
+      "note": "过梁余量 1132 mm；平弧挑战层高较小"
+    },
+    {
+      "case": "成年三分-标准",
+      "release_height_m": 2.1,
+      "release_angle_deg": 48.0,
+      "distance_m": 6.75,
+      "v0_mps": 8.73,
+      "apex_height_m": 4.246,
+      "apex_x_m": 3.865,
+      "rim_entry_angle_deg": 39.7,
+      "ball_top_at_apex_m": 4.366,
+      "clearance_to_beam_m": 0.884,
+      "clearance_to_slab_m": 1.084,
+      "beam_conflict": false,
+      "slab_conflict": false,
+      "fixture_conflict_assumed_lights_at_m": 4.8,
+      "light_conflict": false,
+      "status": "PASS",
+      "note": "过梁余量 884 mm；主流训练弧线"
+    },
+    {
+      "case": "成年三分-高弧",
+      "release_height_m": 2.0,
+      "release_angle_deg": 52.0,
+      "distance_m": 6.75,
+      "v0_mps": 8.81,
+      "apex_height_m": 4.459,
+      "apex_x_m": 3.842,
+      "rim_entry_angle_deg": 44.1,
+      "ball_top_at_apex_m": 4.579,
+      "clearance_to_beam_m": 0.671,
+      "clearance_to_slab_m": 0.871,
+      "beam_conflict": false,
+      "slab_conflict": false,
+      "fixture_conflict_assumed_lights_at_m": 4.8,
+      "light_conflict": false,
+      "status": "PASS",
+      "note": "过梁余量 671 mm；高抛入筐，顶点最高"
+    },
+    {
+      "case": "高大球员三分",
+      "release_height_m": 2.3,
+      "release_angle_deg": 47.0,
+      "distance_m": 6.75,
+      "v0_mps": 8.6,
+      "apex_height_m": 4.319,
+      "apex_x_m": 3.765,
+      "rim_entry_angle_deg": 40.4,
+      "ball_top_at_apex_m": 4.439,
+      "clearance_to_beam_m": 0.811,
+      "clearance_to_slab_m": 1.011,
+      "beam_conflict": false,
+      "slab_conflict": false,
+      "fixture_conflict_assumed_lights_at_m": 4.8,
+      "light_conflict": false,
+      "status": "PASS",
+      "note": "过梁余量 811 mm；出手点高，顶点相对较低"
+    },
+    {
+      "case": "极限低出手三分",
+      "release_height_m": 1.8,
+      "release_angle_deg": 55.0,
+      "distance_m": 6.75,
+      "v0_mps": 9.0,
+      "apex_height_m": 4.569,
+      "apex_x_m": 3.878,
+      "rim_entry_angle_deg": 46.6,
+      "ball_top_at_apex_m": 4.689,
+      "clearance_to_beam_m": 0.561,
+      "clearance_to_slab_m": 0.761,
+      "beam_conflict": false,
+      "slab_conflict": false,
+      "fixture_conflict_assumed_lights_at_m": 4.8,
+      "light_conflict": false,
+      "status": "PASS",
+      "note": "过梁余量 561 mm；低出手高弧，最不利层高"
+    }
+  ],
+  "assumptions": [
+    {
+      "key": "柱距 X",
+      "value": "8.4 m（柱中心）",
+      "status": "待核实",
+      "source": "商业常见经济柱网 8.4m，原图未送达"
+    },
+    {
+      "key": "柱距 Y",
+      "value": "8.4 m（柱中心）",
+      "status": "待核实",
+      "source": "同上"
+    },
+    {
+      "key": "柱截面",
+      "value": "600×600 mm",
+      "status": "待核实",
+      "source": "保守假设；实测前不得按更小截面压缩净距"
+    },
+    {
+      "key": "柱周缓冲",
+      "value": "150 mm",
+      "status": "待核实",
+      "source": "防撞软包+通行安全余量"
+    },
+    {
+      "key": "工作轮廓",
+      "value": "42.0×21.0 m ≈ 882㎡",
+      "status": "待核实",
+      "source": "用于逼近任务所述约844㎡斜线区域；非竣工实测"
+    },
+    {
+      "key": "建筑面积",
+      "value": "844.0㎡",
+      "status": "任务给定",
+      "source": "斜线区域建筑面积"
+    },
+    {
+      "key": "实用面积",
+      "value": "675.0㎡",
+      "status": "任务给定",
+      "source": "物业实用口径"
+    },
+    {
+      "key": "梁底净高",
+      "value": "5.3 m",
+      "status": "任务给定",
+      "source": "投篮轨迹关键高度"
+    },
+    {
+      "key": "顶部高度",
+      "value": "5.5 m",
+      "status": "任务给定",
+      "source": "板底/结构顶部约值"
+    },
+    {
+      "key": "罚球距离",
+      "value": "5.65 m",
+      "status": "规范推算",
+      "source": "FIBA 罚球线距板面5.80−篮心偏距0.15"
+    },
+    {
+      "key": "三分距离",
+      "value": "6.75 m",
+      "status": "任务给定",
+      "source": "正面三分，篮心投影基准"
+    },
+    {
+      "key": "自动发球机外形",
+      "value": "深度1.20m × 宽2.20m（含收球位）",
+      "status": "待核实",
+      "source": "设备选型前占位；以厂家图纸替换"
+    },
+    {
+      "key": "收球网深度",
+      "value": "篮后 0.90 m",
+      "status": "待核实",
+      "source": "柔性隔网+收球通道占位"
+    }
+  ]
+}
